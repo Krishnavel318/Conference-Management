@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Speaker Search" class="slds-p-around_medium">
+    <div  class="slds-p-around_medium"> 
+        <lightning-input label="Name" onchange={handleName}></lightning-input>
+    <lightning-combobox
+        label="Speciality"
+        options={options}
+        onchange={handleSpeciality}>
+    </lightning-combobox>
+    <br>
+
+    <c-speaker-list speakers={speakers}></c-speaker-list>
+    </div>
+    
+     </lightning-card>
+
+    
+</template>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#7703FD</headerColor>
+        <logo>microphonevintageretromiclinepopart</logo>
+        <logoVersion>1</logoVersion>
+        <shouldOverrideOrgTheme>true</shouldOverrideOrgTheme>
+    </brand>
+    <description>Custom application to manage tech conference.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Conference Management</label>
+    <navType>Standard</navType>
+    <tabs>Speaker__c</tabs>
+    <tabs>Session__c</tabs>
+    <tabs>Speaker_Assignment__c</tabs>
+    <tabs>Search_speaker_and_book_session</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Conference_Management_UtilityBar</utilityBar>
+</CustomApplication>
